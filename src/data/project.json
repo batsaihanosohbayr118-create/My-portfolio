@@ -128,7 +128,7 @@
       }
     ],
     "image": "./images/project1.webp",
-    "codeUrl": "https://github.com/batsaihanosohbayr118-create/sonor.mn",
+    "codeUrl": "https://github.com/batsaihanosohbayr118-create/Sonor",
     "demoUrl": "https://www.sonornews.mn/",
     "tags": [
       "Next.js",
@@ -891,7 +891,7 @@
       }
     ],
     "image": "./images/project10.webp",
-    "codeUrl": "https://github.com/batsaihanosohbayr118-create/Amralt",
+    "codeUrl": "https://github.com/batsaihanosohbayr118-create/Camp",
     "demoUrl": "https://amralt.vercel.app/",
     "tags": [
       "Next.js",
@@ -961,7 +961,7 @@
       }
     ],
     "image": "./images/project11.webp",
-    "codeUrl": "https://github.com/batsaihanosohbayr118-create/Eyewear",
+    "codeUrl": "https://github.com/batsaihanosohbayr118-create/Eyewear-luxe",
     "demoUrl": "https://eyewear-five.vercel.app/",
     "tags": [
       "Next.js 14 (App Router)",
