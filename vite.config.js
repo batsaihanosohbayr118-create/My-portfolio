@@ -2,9 +2,9 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-const base = "/Portfolio/";
+const base = "/My-portfolio/";
 
-// Vite only serves the app under "/Portfolio/"; send "/" and "/Portfolio" there too
+// Vite only serves the app under the project base; redirect the root paths there too.
 const redirectToBase = () => {
   const redirect = (req, res, next) => {
     if (req.url === "/" || req.url === base.slice(0, -1)) {
